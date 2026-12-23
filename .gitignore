@@ -1,33 +1,112 @@
-HELP.md
-target/
-.mvn/wrapper/maven-wrapper.jar
-!**/src/main/**/target/
-!**/src/test/**/target/
+# EasyInvest | credenciais locais em qualquer pasta
+.env
+.env.*
+*.env
+*.env.*
+.envrc
+!.env.example
+!.env.template
+!*.env.example
+.npmrc
+.netrc
+.git-credentials
+.m2/settings.xml
+secrets/
+.secrets/
+credentials.json
+credentials.*.json
+secrets.json
+secrets.properties
+*token.txt
+*password.txt
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa
+id_ed25519
 
-### STS ###
-.apt_generated
-.classpath
-.factorypath
-.project
-.settings
-.springBeans
-.sts4-cache
+# Configurações locais com credenciais. Versione os modelos .example.
+/backend/src/main/resources/application.properties
+/backend/src/main/resources/application.yml
+/backend/src/main/resources/application.yaml
+application-local.*
+application-secret*.*
+/backend/docker-compose.yml
+/backend/docker-compose.yaml
+compose.override.*
+docker-compose.override.*
 
-### IntelliJ IDEA ###
-.idea
-*.iws
+# VS Code, IntelliJ, Eclipse e NetBeans
+.vscode/
+*.code-workspace
+.idea/
 *.iml
 *.ipr
+*.iws
+.classpath
+.project
+.settings/
+.factorypath
+.apt_generated/
+nbproject/private/
+*.launch
+.history/
 
-### NetBeans ###
-/nbproject/private/
-/nbbuild/
-/dist/
-/nbdist/
-/.nb-gradle/
+# Java e Maven
+target/
+out/
+*.class
+*.jar
+*.war
+*.ear
+!**/.mvn/wrapper/maven-wrapper.jar
+hs_err_pid*
+replay_pid*
+*.hprof
+*.jfr
+
+# Node, Vite e TypeScript. Mantenha os package-lock.json.
+node_modules/
+dist/
+dist-ssr/
 build/
-!**/src/main/**/build/
-!**/src/test/**/build/
+.vite/
+.cache/
+.npm/
+*.tsbuildinfo
+coverage/
+.nyc_output/
+.eslintcache
+.pnpm-store/
 
-### VS Code ###
-.vscode/
+# Dados, exportações, logs e cópias locais
+mysql-data/
+mysql_data/
+db-data/
+backups/
+exports/
+logs/
+*.log
+*.log.*
+*.sql.gz
+*.dump
+*.sqlite*
+*.db
+*.bak
+*.tmp
+*.swp
+*~
+*.zip
+*.7z
+*.rar
+*.tar.gz
+*.csv
+!**/src/test/resources/**/*.csv
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+/backend/src/test/resources/application.properties

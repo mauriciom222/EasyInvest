@@ -1,0 +1,8 @@
+Coloque gateway ao lado de frontend e backend dentro de EasyInvest.
+Use Node.js 24 ou 26. Inicie o MySQL e o Java antes de abrir Iniciar-Gateway.cmd.
+No CMD, a alternativa é executar npm ci e depois npm start nesta pasta.
+O arquivo .env contém os valores de desenvolvimento do projeto original.
+Se a senha do usuário myuser no MySQL mudou, ajuste DB_PASSWORD no .env.
+Não publique o .env. Use apenas dados fictícios neste ambiente local.
+O banco esperado é mydatabase na porta 3306. O Java atende em 8080.
+Acesse http://localhost:3000 ou mantenha o Vite na porta 5173.
